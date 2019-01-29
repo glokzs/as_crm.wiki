@@ -50,3 +50,5 @@ $(document).ready(function($) {
 ````
 4) Получаем результат:
 [Результат](http://prntscr.com/mdm8kn)
+
+Итого: [весь код страницы](http://prntscr.com/mdm9xg)
