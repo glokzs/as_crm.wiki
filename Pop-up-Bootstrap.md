@@ -56,6 +56,8 @@ data-toggle="modal" data-target="#exampleModal"
     <%= image_tag @teacher.picture, size: 100, data: {toggle:"modal", target:"#exampleModal"} %>
 <% end %>
 ````
+После чего наша аватарка становится кнопкой, по нажатию на которую открывается модальное окно.
+
 3) добавляем уже фото оригинальных размеров в тело модалки, к примеру так:
 ````html
 <div class="modal-body">
