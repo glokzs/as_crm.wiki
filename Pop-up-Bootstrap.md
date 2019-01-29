@@ -1,7 +1,6 @@
 Инструкция:
 Допустим, у нас есть страница:
-[1](http://prntscr.com/mdle89)
-![1](http://prntscr.com/mdle89)
+[Ссылка на фото](http://prntscr.com/mdle89)
 
 Хотим сделать чтобы по клику на фото, оно открывалось в полном размере.
 
@@ -59,4 +58,4 @@ data-toggle="modal" data-target="#exampleModal"
 ````
 4) Гордимся собой!
 В итоге, при нажатии на аватарку получаем такой результат:
-![](http://prntscr.com/mdlhjr)
+[Результат](http://prntscr.com/mdlhjr)
