@@ -50,6 +50,12 @@ data: {toggle:"modal", target:"#exampleModal"}
 ````html
 data-toggle="modal" data-target="#exampleModal"
 ````
+В итоге мы должны получить такую конструкцию:
+````ruby
+<% if @teacher.picture.attached? %>
+    <%= image_tag @teacher.picture, size: 100, data: {toggle:"modal", target:"#exampleModal"} %>
+<% end %>
+````
 3) добавляем уже фото оригинальных размеров в тело модалки, к примеру так:
 ````html
 <div class="modal-body">
